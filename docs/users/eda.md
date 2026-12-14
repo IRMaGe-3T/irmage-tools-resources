@@ -48,6 +48,7 @@ The main steps of the script are the following:
 7. Save regressors (tonic and phasic) and figures.
 
 The program provides 4 files:
+
 - _eda_phasic_reg.csv: phasic EDA regressor.
 - _eda_tonic_reg.csv: tonic EDA regressor.
 - _eda_timing.txt: information about the detected fMRI acquisition timing and acquisition parameters.
